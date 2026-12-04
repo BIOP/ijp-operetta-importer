@@ -1171,15 +1171,14 @@ public class OperettaManager {
        CommandService cs = ctx.getService(CommandService.class);
 
         try {
-            cs.run(KheopsExportImagePlusCommand.class, true,
+            cs.run(KheopsExportImagePlusCommand.class, false,
                     "image", wellImage,
                     "output_dir", savingPath,
                     "compression", "LZW",
                     "subset_channels","",
                     "subset_slices","",
                     "subset_frames","",
-                    "message","",
-                    "compress_temp_files",false).get();
+                    "message","").get();
         } catch (InterruptedException | ExecutionException e) {
             throw new RuntimeException(e);
         }
