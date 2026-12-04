@@ -1171,7 +1171,7 @@ public class OperettaManager {
        CommandService cs = ctx.getService(CommandService.class);
 
         try {
-            cs.run(KheopsExportImagePlusCommand.class, true,
+            cs.run(KheopsExportImagePlusCommand.class, false,
                     "image", wellImage,
                     "output_dir", savingPath,
                     "compression", "LZW",
