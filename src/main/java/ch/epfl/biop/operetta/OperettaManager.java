@@ -1178,8 +1178,7 @@ public class OperettaManager {
                     "subset_channels","",
                     "subset_slices","",
                     "subset_frames","",
-                    "message","",
-                    "compress_temp_files",false).get();
+                    "message","").get();
         } catch (InterruptedException | ExecutionException e) {
             throw new RuntimeException(e);
         }
